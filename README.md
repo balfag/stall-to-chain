@@ -213,4 +213,4 @@ IndexedDB браузера, база `stall-to-chain`:
 
 ## История работы с AI
 
-См. [docs/AI_HISTORY.md](docs/AI_HISTORY.md).
+См. [docs/AI_HISTORY.md](docs/AI_HISTORY.md). Полный транскрипт сессии лежит в [docs/ai-history/](docs/ai-history/). Обновить его: `npm run ai-history`.
